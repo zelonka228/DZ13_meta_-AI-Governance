@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "ruleId": "ARC101",
+      "severity": "ERROR",
+      "targetContains": "backend",
+      "fileNameContains": "Controller",
+      "containsText": "Sum(",
+      "message": "Business logic must not be executed in a controller.",
+      "recommendation": "Move the calculation to an Application Service."
+    },
+    {
+      "ruleId": "UI301",
+      "severity": "WARNING",
+      "targetContains": "frontend",
+      "fileNameContains": "Page",
+      "containsText": "fetch(\"/api/",
+      "message": "UI component calls API directly.",
+      "recommendation": "Use the state/api layer for HTTP access."
+    },
+    {
+      "ruleId": "DEP201",
+      "severity": "ERROR",
+      "targetContains": "backend",
+      "fileNameContains": "Domain",
+      "containsText": "Infrastructure",
+      "message": "Domain layer must not depend on Infrastructure.",
+      "recommendation": "Keep infrastructure dependencies outside Domain."
+    }
+  ]
+}

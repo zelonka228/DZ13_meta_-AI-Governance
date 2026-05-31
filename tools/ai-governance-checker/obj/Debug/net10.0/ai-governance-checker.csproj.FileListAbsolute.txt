@@ -1,0 +1,14 @@
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\bin\Debug\net10.0\ai-governance-checker.exe
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\bin\Debug\net10.0\ai-governance-checker.deps.json
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\bin\Debug\net10.0\ai-governance-checker.runtimeconfig.json
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\bin\Debug\net10.0\ai-governance-checker.dll
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\bin\Debug\net10.0\ai-governance-checker.pdb
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\obj\Debug\net10.0\ai-governance-checker.GeneratedMSBuildEditorConfig.editorconfig
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\obj\Debug\net10.0\ai-governance-checker.AssemblyInfoInputs.cache
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\obj\Debug\net10.0\ai-governance-checker.AssemblyInfo.cs
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\obj\Debug\net10.0\ai-governance-checker.csproj.CoreCompileInputs.cache
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\obj\Debug\net10.0\ai-governance-checker.dll
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\obj\Debug\net10.0\refint\ai-governance-checker.dll
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\obj\Debug\net10.0\ai-governance-checker.pdb
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\obj\Debug\net10.0\ai-governance-checker.genruntimeconfig.cache
+D:\MetaPrograming\С#meta_dz\DZ13\tools\ai-governance-checker\obj\Debug\net10.0\ref\ai-governance-checker.dll
